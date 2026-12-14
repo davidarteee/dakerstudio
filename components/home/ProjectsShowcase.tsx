@@ -49,9 +49,6 @@ export function ProjectsShowcase({ lang, t }: { lang: Lang; t: Dictionary }) {
         <div className="pslide" key={p.id}>
           <Link href={href} className="pslide__frame" aria-label={`${t.projects.view}: ${name}`} draggable={false}>
             <Picture image={p.images.hover} alt="" sizes="(min-width: 861px) 80vw, 88vw" className="pslide__bg" />
-            <span className="pslide__name" aria-hidden="true">
-              {name}
-            </span>
             <span className="pslide__more">{t.cursor.view}</span>
           </Link>
           <div className="pslide__meta">
